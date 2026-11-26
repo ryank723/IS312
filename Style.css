@@ -1,0 +1,29 @@
+body {
+	width: 700px;
+	margin: auto;
+	zoom: 150%;
+	background-color: #D8E2ED;
+}
+img {	
+	width: 150px;
+	height: auto;
+	float: left;
+	margin-left:20px;
+	
+}
+
+table {
+	float: left;
+	width: 400px;
+	height: 150px;
+	font-size: 16px;
+}
+
+h1 { 
+	width: 700px;
+	text-align: center;
+}
+h2 {
+	width: 700px;
+	font-size: 16px
+}
